@@ -1,0 +1,20 @@
+# ViDoRe v1 benchmark configuration (Figure 3, Table 1, Table 5)
+dataset: vidore_v1
+subsets:
+  - arxivqa
+  - docvqa
+  - infovqa
+  - tabfquad
+  - tatdqa
+  - shiftproject
+  - synthetic_ai
+  - synthetic_energy
+  - synthetic_gov
+  - synthetic_health
+backbones:
+  - jina-v4
+  - colqwen3
+  - colembed
+storage_ratios: [0.50, 0.20, 0.10, 0.05]
+methods: [full_index, sap, visual_cues, semantic_clustering, anchorfold, sculpting, qcr]
+top_k_eval: 5

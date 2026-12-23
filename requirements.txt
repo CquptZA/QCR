@@ -1,0 +1,16 @@
+# Core QCR engine (CPU-runnable with zero heavy dependencies)
+numpy>=1.24.0
+pillow>=10.0.0
+pyyaml>=6.0
+scipy>=1.11.0
+tqdm>=4.66.0
+
+# Pretrained multi-vector backbones (jina-v4, ColQwen3-4B, Nemotron ColEmbed-3B) & datasets
+torch>=2.3.0
+transformers>=4.49.0
+accelerate>=0.34.0
+datasets>=2.20.0
+
+# Optional: PDF rendering for MMLongBench-Doc & LongDocURL, plus Qwen2.5-VL QA
+pymupdf>=1.24.0
+qwen-vl-utils>=0.0.8

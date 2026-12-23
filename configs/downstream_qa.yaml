@@ -1,0 +1,13 @@
+# Evidence-guided downstream long-document QA configuration (Section 3.3, Table 2 & 3)
+datasets:
+  - mmlongbench_doc
+  - longdocurl
+retriever_backbone: colqwen3
+qa_model: Qwen/Qwen2.5-VL-7B-Instruct
+storage_ratio: 0.05
+evidence_top_k: 5
+evidence_categories:
+  - Single-Evidence
+  - Multi-Evidence
+  - Cross-Page
+  - Compositional

@@ -1,0 +1,16 @@
+# ViDoRe v2 benchmark configuration (Figure 3, Table 1, Table 4)
+dataset: vidore_v2
+subsets:
+  - esg_reports_v2
+  - biomedical_lectures_v2
+  - economics_reports_v2
+  - esg_reports_human_v2
+language: english
+backbones:
+  - jina-v4
+  - colqwen3
+  - colembed
+storage_ratios: [0.50, 0.20, 0.10, 0.05]
+methods: [full_index, sap, visual_cues, semantic_clustering, anchorfold, sculpting, qcr]
+heterogeneity_storage_ratio: 0.10
+top_k_eval: 5

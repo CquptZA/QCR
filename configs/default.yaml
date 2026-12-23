@@ -1,0 +1,15 @@
+# Default QCR hyperparameter configuration (Section 2 & 3.1)
+qcr:
+  storage_ratio: 0.05          # Byte-level storage ratio rho relative to Full Index
+  rank: null                   # Set integer r or keep null for explained-energy criterion
+  explained_energy: 0.85       # Cumulative residual singular-value energy threshold
+  min_rank: 4
+  max_rank: 16
+  trust_quantile: 0.90         # Quantile of empirical whitened residual norms for tau_i
+  top_k: 4                     # Activated groups K per query token (main retrieval hyperparameter)
+  budget: null                 # null => B = M (matches static interaction budget)
+  clustering: spherical_kmeans # spherical_kmeans | kmeans | hierarchical
+  kmeans_iters: 25
+  dtype_bytes: 2               # 2 bytes (fp16/bf16) per scalar for matched storage accounting
+  eps: 1.0e-8
+  seed: 42
