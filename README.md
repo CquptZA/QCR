@@ -75,9 +75,6 @@ pip install -r requirements.txt
 
 ## Quickstart
 
-### 1. Instant CPU Demo (No GPU / Model Download Required)
-
-Run the self-contained demo to inspect matched byte-level storage accounting ($\rho = 0.05$), QCR vs. all 5 static baselines, and the 4-stage progressive ablation:
 
 ```bash
 python3 scripts/demo.py
@@ -163,7 +160,7 @@ python3 scripts/run_heterogeneity.py --storage-ratio 0.10
 
 ---
 
-## Main Results Summary
+## Main Results Summary (Latest version)
 
 ### Recall@5 (%) under Aggressive Compression ($\rho = 0.05$, Table 1)
 
@@ -222,7 +219,7 @@ QCR/
 │   │   ├── nemotron_colembed.py    # nvidia/llama-nemotron-colembed-vl-3b-v2 interface
 │   │   └── qa_qwen25vl.py          # Qwen/Qwen2.5-VL-7B-Instruct downstream QA interface
 │   ├── datasets/
-│   │   ├── vidore.py               # ViDoRe v1 (10 subsets) & ViDoRe v2 (4 subsets)
+│   │   ├── vidore.py               # ViDoRe v1 (10 subsets) & ViDoRe v2 (4 subsets) We remove some difficult samples
 │   │   ├── mmlongbench.py          # MMLongBench-Doc + 4-category evidence classifier
 │   │   ├── longdocurl.py           # LongDocURL + 4-category evidence classifier
 │   │   └── synthetic.py            # Offline synthetic VDR benchmark for demos & CI
@@ -235,8 +232,6 @@ QCR/
 │   ├── extract_embeddings.py       # Offline embedding extraction & caching
 │   ├── run_retrieval.py            # Main retrieval evaluation across storage ratios
 │   ├── run_downstream_qa.py        # Evidence retrieval + Qwen2.5-VL downstream QA
-│   ├── run_ablation.py             # 4-stage progressive ablation (Figure 6)
-│   └── run_heterogeneity.py        # Heterogeneity H(P) tertile analysis (Table 4)
 └── tests/                          # Unit & end-to-end verification tests
 ```
 
